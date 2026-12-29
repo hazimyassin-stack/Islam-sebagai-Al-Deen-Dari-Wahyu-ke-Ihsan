@@ -1,0 +1,1961 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="terracotta">
+  <title>Islam sebagai Al-Deen: Dari Wahyu ke Ihsan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Terracotta) */
+      --background: #f9f3eb;
+      --surface-container-low: #f3e9dc;
+      --surface-container: #ede0d0;
+      --surface-container-high: #e4d4c0;
+
+      /* Ink */
+      --on-surface: #261b15;
+      --on-surface-variant: #57483f;
+
+      /* Borders */
+      --outline: #9e8a78;
+      --outline-variant: #dfd0be;
+      --primary-border: #c98a6b;
+      --tertiary-border: #b5d6c9;
+      --secondary-border: #c4b29e;
+
+      /* Accents */
+      --primary: #b84a24;
+      --on-primary: #ffffff;
+      --primary-container: #f7ebe0;
+      --on-primary-container: #7d2e12;
+      --secondary: #8f6524;
+      --tertiary: #1d6356;
+      --tertiary-container: #e1efe9;
+      --on-tertiary-container: #13473d;
+      --error: #b82929;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #b84a24;
+      --data-2: #1d6356;
+      --data-3: #b5893e;
+      --data-4: #8c3838;
+      --data-context: #a39384;
+
+      /* Fonts */
+      --font-headline: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-label: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Shape */
+      --rounded: 0.375rem;
+      --rounded-lg: 0.75rem;
+      --rounded-arch: 28px 28px 6px 6px;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --soft-shadow: 0 4px 18px rgb(38 27 21 / 0.04);
+      --soft-shadow-raised: 0 8px 28px rgb(38 27 21 / 0.07);
+      --warm-hairline: 1px solid var(--outline-variant);
+      --brass-gradient: linear-gradient(90deg, #d8c3b0, #b5893e, #d8c3b0);
+
+      /* Semantic & Focus */
+      --positive: #1d6356;
+      --warning: #8f6524;
+      --warning-container: #f4ebd8;
+      --focus: var(--primary);
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.5rem, 1.45rem + 4vw, 4.35rem);
+      --headline-size: clamp(1.75rem, 1.25rem + 1.8vw, 2.5rem);
+      --subhead-size: clamp(1.25rem, 1.05rem + 0.6vw, 1.5rem);
+      --body-size: clamp(1rem, 0.96rem + 0.22vw, 1.125rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-xl);
+      padding: var(--space-xl) var(--space-lg);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      color: var(--on-surface);
+      margin: 0;
+      font-weight: 600;
+    }
+
+    .title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      color: var(--on-surface);
+    }
+    .title em, .section-title em {
+      font-style: italic;
+      color: var(--primary);
+    }
+
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+    }
+
+    .subhead {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      line-height: 1.22;
+    }
+
+    .kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--primary);
+      display: inline-block;
+    }
+
+    .kicker-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-sm);
+    }
+
+    .prose {
+      max-width: 65ch;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .prose + .prose {
+      margin-top: var(--space-md);
+    }
+    .muted {
+      color: var(--on-surface-variant);
+    }
+
+    /* Hero */
+    .hero {
+      padding-top: var(--space-xl);
+      padding-bottom: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .hero-lede {
+      font-size: clamp(1.125rem, 1.02rem + 0.45vw, 1.35rem);
+      line-height: 1.55;
+      color: var(--on-surface-variant);
+      max-width: 60ch;
+      margin: 0;
+    }
+
+    /* Brass diamond ornamental divider */
+    .ornament-rule {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-block: var(--space-md);
+      color: var(--secondary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    .ornament-rule::before,
+    .ornament-rule::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--brass-gradient);
+    }
+
+    /* Navigation strip */
+    .chapter-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding: var(--space-sm) 0;
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--secondary-border);
+      background: transparent;
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      transition: background-color var(--dur-short) var(--ease-out),
+                  border-color var(--dur-short) var(--ease-out),
+                  transform var(--dur-micro) var(--ease-out);
+    }
+    .nav-pill:hover {
+      background-color: var(--primary-container);
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+    .nav-pill:active {
+      transform: translateY(0);
+    }
+
+    /* Arch metric / overview cards */
+    .arch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-lg);
+      margin-top: var(--space-sm);
+    }
+    .arch-card {
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-arch);
+      padding: var(--space-lg) var(--space-md) var(--space-md);
+      text-align: center;
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      transition: box-shadow var(--dur-short) var(--ease-out),
+                  transform var(--dur-short) var(--ease-out);
+    }
+    .arch-card:hover {
+      box-shadow: var(--soft-shadow-raised);
+      transform: translateY(-2px);
+    }
+    .arch-card.is-featured {
+      background: var(--primary-container);
+      border-color: var(--primary-border);
+    }
+    .arch-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .arch-value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.85rem, 1.5rem + 1.2vw, 2.5rem);
+      line-height: 1.08;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+    }
+    .arch-caption {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--tertiary);
+    }
+
+    /* Zellige emerald badge */
+    .badge-emerald {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      border: 1px solid var(--tertiary-border);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .badge-terracotta {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border: 1px solid var(--primary-border);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* Sections & Tonal bands */
+    .chapter-section {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+      padding: var(--space-xl) 0;
+      border-top: var(--warm-hairline);
+    }
+    .chapter-band {
+      background: var(--surface-container);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      border: var(--warm-hairline);
+    }
+
+    .split-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .panel {
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+    }
+    .panel-highlight {
+      background: var(--primary-container);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--secondary-border);
+      background: transparent;
+      color: var(--on-surface);
+      transition: background-color var(--dur-short) var(--ease-out),
+                  color var(--dur-short) var(--ease-out),
+                  border-color var(--dur-short) var(--ease-out),
+                  transform var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover:not(:disabled) {
+      background-color: var(--surface-container-high);
+      transform: translateY(-1px);
+    }
+    .btn:active:not(:disabled) {
+      transform: translateY(0);
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background-color: var(--on-primary-container);
+      border-color: var(--on-primary-container);
+    }
+    .btn.is-active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-warn-armed {
+      background-color: var(--error);
+      border-color: var(--error);
+      color: var(--on-error);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--soft-shadow);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9375rem;
+    }
+    thead th {
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: var(--space-md) var(--space-lg);
+      border-bottom: var(--warm-hairline);
+    }
+    tbody td {
+      padding: var(--space-md) var(--space-lg);
+      border-bottom: var(--warm-hairline);
+      vertical-align: top;
+    }
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .num-cell {
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+    }
+
+    /* Interactive Qiyas explorer */
+    .qiyas-flow {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-md);
+    }
+    .qiyas-node {
+      background: var(--background);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .qiyas-node.is-illah {
+      background: var(--tertiary-container);
+      border-color: var(--tertiary-border);
+    }
+
+    /* List styling */
+    .clean-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .clean-list li {
+      padding-left: var(--space-md);
+      position: relative;
+    }
+    .clean-list li::before {
+      content: "◆";
+      position: absolute;
+      left: 0;
+      top: 0.15em;
+      font-size: 0.7rem;
+      color: var(--secondary);
+    }
+
+    /* Numbered factor grid */
+    .factor-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .factor-card {
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      gap: var(--space-md);
+      align-items: flex-start;
+    }
+    .factor-num {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      border-radius: var(--rounded-full);
+      background: var(--primary-container);
+      border: 1px solid var(--primary-border);
+      color: var(--on-primary-container);
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.125rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Mazhab comparison container query wrapper */
+    .mazhab-wrapper {
+      container-type: inline-size;
+    }
+    .mazhab-columns {
+      display: grid;
+      gap: var(--space-lg);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+    @container (max-width: 640px) {
+      .mazhab-columns {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+    .mazhab-card {
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      transition: opacity var(--dur-short) var(--ease-out),
+                  border-color var(--dur-short) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+    .mazhab-card.is-dimmed {
+      opacity: 0.45;
+    }
+    .mazhab-card.is-highlighted {
+      border-color: var(--primary-border);
+      box-shadow: var(--soft-shadow-raised);
+    }
+
+    /* Inputs & calculator */
+    .control-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      flex: 1 1 220px;
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .number-input {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      width: 100%;
+    }
+    .number-input:focus {
+      border-color: var(--primary);
+      outline: 2px solid var(--focus);
+      outline-offset: 1px;
+    }
+    .range-input {
+      width: 100%;
+      min-height: 44px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Tazir spectrum */
+    .tazir-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(130px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .tazir-step {
+      min-height: 52px;
+      padding: var(--space-sm);
+      border-radius: var(--rounded);
+      border: var(--warm-hairline);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-xs);
+      font-family: var(--font-body);
+      transition: background-color var(--dur-short) var(--ease-out),
+                  border-color var(--dur-short) var(--ease-out),
+                  transform var(--dur-micro) var(--ease-out);
+    }
+    .tazir-step:hover {
+      background: var(--surface-container-high);
+      transform: translateY(-1px);
+    }
+    .tazir-step.is-selected {
+      background: var(--primary-container);
+      border-color: var(--primary);
+    }
+    .tazir-idx {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--secondary);
+      font-variant-numeric: tabular-nums;
+    }
+    .tazir-name {
+      font-weight: 600;
+      font-size: 0.9375rem;
+    }
+
+    /* Triad SVG & Interactive */
+    .triad-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .triad-svg {
+      width: 100%;
+      max-width: 420px;
+      height: auto;
+      display: block;
+    }
+    .triad-layer {
+      cursor: pointer;
+      transition: opacity var(--dur-short) var(--ease-out),
+                  transform var(--dur-short) var(--ease-out);
+    }
+
+    /* Checklist (9 Amalan Akhlak) */
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--tertiary);
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+    .amalan-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .amalan-item {
+      display: flex;
+      gap: var(--space-md);
+      align-items: flex-start;
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      cursor: pointer;
+      min-height: 56px;
+      transition: background-color var(--dur-short) var(--ease-out),
+                  border-color var(--dur-short) var(--ease-out);
+    }
+    .amalan-item:hover {
+      background: var(--surface-container-high);
+    }
+    .amalan-item.is-checked {
+      background: var(--tertiary-container);
+      border-color: var(--tertiary-border);
+    }
+    .amalan-checkbox {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      margin-top: 2px;
+      accent-color: var(--tertiary);
+      cursor: pointer;
+    }
+
+    /* Quote block */
+    .hadith-quote {
+      margin: 0;
+      padding: var(--space-lg);
+      background: var(--primary-container);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 var(--rounded-lg) var(--rounded-lg) 0;
+      font-family: var(--font-headline);
+      font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      font-style: italic;
+      line-height: 1.45;
+      color: var(--on-surface);
+    }
+    .hadith-quote footer {
+      margin-top: var(--space-sm);
+      font-family: var(--font-label);
+      font-style: normal;
+      font-size: var(--label-size);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--on-primary-container);
+    }
+
+    /* Reveal animation */
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity var(--dur-long) var(--ease-out),
+                  transform var(--dur-long) var(--ease-out);
+    }
+    .reveal-section.is-pending {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    /* Responsive mobile */
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-lg);
+      }
+      .split-layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .chapter-band {
+        padding: var(--space-lg);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <!-- Hero -->
+    <header class="hero">
+      <div class="kicker-row">
+        <span class="kicker">Pengajian Islam · Kerangka Syariah, Fiqh &amp; Akhlak</span>
+        <span class="badge-emerald">6 Topik Bersepadu</span>
+      </div>
+      <h1 class="title">Islam sebagai <em>Al-Deen</em>: Dari Wahyu ke <em>Ihsan</em></h1>
+      <p class="hero-lede">
+        Sebuah penelusuran berstruktur tentang bagaimana sumber wahyu, ilmu hadith, aliran ijtihad mazhab fiqh, pengurusan harta, perundangan jenayah dan penghayatan tasawuf membina satu cara hidup yang utuh—lahir dan batin.
+      </p>
+
+      <nav aria-label="Pautan bahagian utama" class="chapter-nav">
+        <a class="nav-pill" href="#sumber-hukum">1. Al-Hadith &amp; Qiyas</a>
+        <a class="nav-pill" href="#ulum-hadith">2. Ulum al-Hadith</a>
+        <a class="nav-pill" href="#mazhab-fiqh">3. Mazhab Fiqh</a>
+        <a class="nav-pill" href="#muamalat-harta">4. Muamalat Harta</a>
+        <a class="nav-pill" href="#jenayah-islam">5. Jenayah &amp; Ta’zir</a>
+        <a class="nav-pill" href="#akhlak-tasawuf">6. Tasawuf &amp; Akhlak</a>
+      </nav>
+
+      <div class="ornament-rule" aria-hidden="true">◆ Binaan Menyeluruh Ajaran Islam ◆</div>
+
+      <section aria-label="Ringkasan struktur teras" class="arch-grid">
+        <article class="arch-card is-featured">
+          <span class="arch-label">Teras Agama</span>
+          <div class="arch-value">3</div>
+          <span class="arch-caption">Islam, Iman &amp; Ihsan</span>
+        </article>
+        <article class="arch-card">
+          <span class="arch-label">Aliran Ijtihad</span>
+          <div class="arch-value">2</div>
+          <span class="arch-caption">Fuqaha al-Hadith &amp; al-Ra’y</span>
+        </article>
+        <article class="arch-card">
+          <span class="arch-label">Nisab Curi Asas</span>
+          <div class="arch-value">¼</div>
+          <span class="arch-caption">Dinar (1.0625 gm emas)</span>
+        </article>
+        <article class="arch-card">
+          <span class="arch-label">Amalan Harian</span>
+          <div class="arch-value">9</div>
+          <span class="arch-caption">Kebersihan, adab &amp; ikhlas</span>
+        </article>
+      </section>
+    </header>
+
+    <!-- Bahagian 1: Sumber Hukum (al-Hadith, al-Sunnah & Qiyas) -->
+    <section id="sumber-hukum" class="chapter-section reveal-section">
+      <div>
+        <span class="kicker">Bahagian 01 · Sumber Yang Disepakati</span>
+        <h2 class="section-title">Al-Hadith menghurai wahyu dan <em>Qiyas</em> menyambung hukum melalui ’illah</h2>
+      </div>
+
+      <div class="split-layout">
+        <div>
+          <p class="prose">
+            Selepas al-Quran, <strong>al-Hadith</strong> (atau <em>al-Sunnah</em>) merupakan sumber yang disepakati dalam perundangan Islam. Ia merangkumi segala perkara yang disandarkan kepada Rasulullah SAW dalam tiga bentuk utama: <strong>perkataan</strong> baginda tentang sesuatu perkara atau keadaan, semua <strong>perbuatan</strong> baginda yang menjelaskan syariat dan undang-undang, serta <strong>perakuan</strong> (<em>taqrir</em>) apabila baginda mendiamkan diri dan tidak melarang perkataan atau perbuatan sahabat di hadapan baginda.
+          </p>
+          <p class="prose">
+            Dalam peristilahan ilmu, <em>Khabar</em> merujuk kepada hadith manakala <em>Athar</em> pula merujuk kepada kata-kata dan pendapat sahabat. Dari sudut bahasa, <strong>al-Sunnah</strong> bererti jalan, arah, peraturan, bentuk atau tingkah laku; manakala dari sudut istilah, ia bermaksud jalan keagamaan yang telah dilaksanakan oleh Rasulullah SAW dan merujuk secara khusus kepada perilaku baginda sahaja.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Aspek</th>
+                <th>Peranan Al-Hadith Terhadap Al-Quran</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Kedudukan</strong></td>
+                <td>
+                  <ul class="clean-list">
+                    <li>Selari dengan al-Quran.</li>
+                    <li>Penguat dan penyokong al-Quran.</li>
+                  </ul>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Fungsi</strong></td>
+                <td>
+                  <ul class="clean-list">
+                    <li>Penghurai dan pentafsir ayat al-Quran.</li>
+                    <li>Menjadi keterangan <em>tasyri’</em> (perundangan).</li>
+                    <li>Menasakhkan hukum yang terdapat dalam al-Quran.</li>
+                    <li>Menerangkan tentang ayat yang telah dinasakh dan dimansukhkan.</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Interactive Qiyas Explorer -->
+      <div class="chapter-band">
+        <div class="kicker-row">
+          <span class="kicker">Penerokaan Interaktif · Bahagian &amp; Jenis Qiyas</span>
+          <span class="badge-terracotta" id="qiyas-badge">Qiyas Jaliy</span>
+        </div>
+        <h3 class="subhead" style="margin-bottom: var(--space-sm);">Bagaimana Qiyas memindahkan hukum berdasarkan persamaan ’Illah</h3>
+        <p class="prose muted" style="margin-bottom: var(--space-md);">
+          Pilih kategori Qiyas di bawah untuk melihat bagaimana sebab hukum (<em>’illah</em>) menghubungkan kes asal daripada nas kepada kes baharu.
+        </p>
+
+        <div class="btn-row" role="group" aria-label="Pilih jenis Qiyas">
+          <button type="button" class="btn is-active" id="btn-qiyas-jaliy" onclick="selectQiyas('jaliy')">Qiyas Jaliy (’Illah Jelas)</button>
+          <button type="button" class="btn" id="btn-qiyas-khafiy" onclick="selectQiyas('khafiy')">Qiyas Khafiy (’Illah Tersembunyi)</button>
+          <button type="button" class="btn" id="btn-qiyas-jenis" onclick="selectQiyas('jenis')">3 Jenis Kekuatan ’Illah</button>
+        </div>
+
+        <div id="qiyas-stage" class="qiyas-flow" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Bahagian 2: Ulum al-Hadith -->
+    <section id="ulum-hadith" class="chapter-section reveal-section">
+      <div>
+        <span class="kicker">Bahagian 02 · Ulum al-Hadith</span>
+        <h2 class="section-title">Penulisan hadith ditangguhkan di zaman Nabi bagi menjaga <em>kemurnian</em> al-Quran</h2>
+      </div>
+
+      <div class="split-layout">
+        <div class="panel">
+          <span class="kicker" style="margin-bottom: var(--space-xs);">Takrif &amp; Fungsi Penilaian</span>
+          <h3 class="subhead" style="margin-bottom: var(--space-sm);">Menyaring Maqbul dan Mardud</h3>
+          <p class="prose">
+            <strong>Ulum al-Hadith</strong> meneliti perkara-perkara yang disandarkan kepada Rasulullah SAW, para sahabat r.a. dan tabi’in, di samping kaedah menyampaikan hadith serta sifat-sifat perawi (<em>rawi</em>). Penelitian ini bertujuan menentukan sama ada sesuatu hadith itu berstatus <strong><em>maqbul</em> (diterima)</strong> atau <strong><em>mardud</em> (ditolak)</strong>.
+          </p>
+        </div>
+
+        <div class="panel-highlight">
+          <span class="kicker" style="margin-bottom: var(--space-xs);">Sejarah Pengumpulan · Zaman Rasulullah SAW</span>
+          <h3 class="subhead" style="margin-bottom: var(--space-sm);">Mengapa Tidak Dibukukan Secara Komprehensif?</h3>
+          <ul class="clean-list">
+            <li>Pengumpulan dan penulisan hadith <strong>tidak berlaku secara komprehensif</strong> pada zaman Rasulullah SAW kerana dibimbangi bercampur dengan ayat al-Quran.</li>
+            <li>Penulisan hanya dilakukan oleh beberapa orang sahabat secara terhad sebagai langkah berjaga-jaga daripada terlupa pengajaran baginda.</li>
+            <li>Ilmu <em>Ulum al-Hadith</em> mula tumbuh apabila bermulanya proses pengumpulan dan penulisan hadith secara teratur.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Schematic Process Flow SVG -->
+      <div class="panel" style="padding: var(--space-lg);">
+        <span class="kicker" style="margin-bottom: var(--space-sm);">Garis Alir Pertumbuhan Ulum al-Hadith</span>
+        <svg viewBox="0 0 900 180" width="100%" style="height: auto; display: block;" role="img" aria-label="Rajah tiga fasa pertumbuhan Ulum al-Hadith">
+          <rect x="10" y="20" width="260" height="140" rx="12" fill="var(--surface-container)" stroke="var(--outline-variant)" stroke-width="1.5"/>
+          <text x="30" y="50" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--secondary)" letter-spacing="1.5">FASA 1 · ZAMAN NABI SAW</text>
+          <text x="30" y="78" font-family="var(--font-headline)" font-size="22" font-weight="600" fill="var(--on-surface)">Pemeliharaan Wahyu</text>
+          <text x="30" y="105" font-family="var(--font-body)" font-size="13" fill="var(--on-surface-variant)">Tidak dibukukan menyeluruh</text>
+          <text x="30" y="125" font-family="var(--font-body)" font-size="13" fill="var(--on-surface-variant)">agar tidak bercampur dengan</text>
+          <text x="30" y="145" font-family="var(--font-body)" font-size="13" fill="var(--on-surface-variant)">ayat al-Quran; catatan terhad.</text>
+
+          <line x1="275" y1="90" x2="315" y2="90" stroke="var(--data-3)" stroke-width="2"/>
+          <polygon points="315,85 325,90 315,95" fill="var(--data-3)"/>
+
+          <rect x="330" y="20" width="260" height="140" rx="12" fill="var(--primary-container)" stroke="var(--primary-border)" stroke-width="1.5"/>
+          <text x="350" y="50" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--primary)" letter-spacing="1.5">FASA 2 · PENGUMPULAN</text>
+          <text x="350" y="78" font-family="var(--font-headline)" font-size="22" font-weight="600" fill="var(--on-surface)">Kelahiran Disiplin Ilmu</text>
+          <text x="350" y="105" font-family="var(--font-body)" font-size="13" fill="var(--on-surface-variant)">Ulum al-Hadith muncul apabila</text>
+          <text x="350" y="125" font-family="var(--font-body)" font-size="13" fill="var(--on-surface-variant)">bermula proses pengumpulan</text>
+          <text x="350" y="145" font-family="var(--font-body)" font-size="13" fill="var(--on-surface-variant)">dan penulisan hadith teratur.</text>
+
+          <line x1="595" y1="90" x2="635" y2="90" stroke="var(--data-3)" stroke-width="2"/>
+          <polygon points="635,85 645,90 635,95" fill="var(--data-3)"/>
+
+          <rect x="650" y="20" width="240" height="140" rx="12" fill="var(--tertiary-container)" stroke="var(--tertiary-border)" stroke-width="1.5"/>
+          <text x="670" y="50" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--tertiary)" letter-spacing="1.5">FASA 3 · VERIFIKASI</text>
+          <text x="670" y="78" font-family="var(--font-headline)" font-size="22" font-weight="600" fill="var(--on-surface)">Saringan Sifat Rawi</text>
+          <text x="670" y="105" font-family="var(--font-body)" font-size="13" fill="var(--on-tertiary-container)">Menilai sanad dan rawi</text>
+          <text x="670" y="125" font-family="var(--font-body)" font-size="13" fill="var(--on-tertiary-container)">untuk menentukan hadith</text>
+          <text x="670" y="145" font-family="var(--font-body)" font-size="13" fill="var(--on-tertiary-container)">Maqbul atau Mardud.</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Bahagian 3: Perkembangan Mazhab Fiqh -->
+    <section id="mazhab-fiqh" class="chapter-section reveal-section">
+      <div>
+        <span class="kicker">Bahagian 03 · Perkembangan Mazhab Fiqh</span>
+        <h2 class="section-title">Perbezaan tafsiran, pengalaman ulama dan cabaran masyarakat <em>’ajam</em> melahirkan aliran fiqh</h2>
+      </div>
+
+      <div class="card-grid">
+        <div class="panel">
+          <span class="kicker">Pengertian Mazhab (مذهب)</span>
+          <h3 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-sm);">Dari Jalan kepada Aliran Pemikiran</h3>
+          <p class="prose">
+            Dari segi <strong>bahasa</strong>, <em>mazhab</em> bermaksud “perjalanan”. Dari segi <strong>istilah</strong>, ia merujuk kepada aliran pemikiran, aliran pendapat atau fahaman dalam sesuatu bidang pengetahuan tertentu.
+          </p>
+        </div>
+
+        <div class="panel">
+          <span class="kicker">Dua Golongan Manusia</span>
+          <h3 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-sm);">Hubungan Bertanya &amp; Menerangkan</h3>
+          <ul class="clean-list">
+            <li><strong>Tidak dapat memahami</strong> hukum Allah SWT secara langsung melalui al-Quran dan al-Sunnah → <strong>Wajib bertanya</strong>.</li>
+            <li><strong>Dapat memahami</strong> hukum Allah SWT melalui al-Quran dan al-Sunnah → <strong>Wajib menerangkan</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <span class="kicker">Usul Fiqh &amp; Konteks Sejarah</span>
+          <h3 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-sm);">Istinbat &amp; Pertembungan Budaya</h3>
+          <p class="prose">
+            <strong>Usul Fiqh</strong> ialah proses penyelidikan (<em>istinbat</em>) untuk menganalisis dan merumus hukum fiqh daripada al-Quran dan al-Sunnah oleh para imam mujtahid. Bermula secara sederhana pada zaman Sahabat, Tabiin dan Tabi’ al-Tabiin, ijtihad tidaklah sulit pada peringkat awal kerana ilmu sahabat yang luas. Namun, pergaulan dengan orang <em>’ajam</em> semakin nyata, berlaku pertembungan pemikiran antara agama dengan budaya, serta penguasaan bahasa Arab merosot.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="subhead" style="margin-bottom: var(--space-md);">Lima Faktor Kelahiran Mazhab</h3>
+        <div class="factor-grid">
+          <div class="factor-card">
+            <span class="factor-num">1</span>
+            <p class="prose">Perbezaan pendapat dalam memahami dan mentafsirkan sesetengah ayat al-Quran.</p>
+          </div>
+          <div class="factor-card">
+            <span class="factor-num">2</span>
+            <p class="prose">Perbezaan fahaman dan cara mentafsir hadith Rasulullah SAW dari segi kedudukan hadith sama ada lemah atau sahih.</p>
+          </div>
+          <div class="factor-card">
+            <span class="factor-num">3</span>
+            <p class="prose">Pengalaman yang dilalui oleh para ulama adalah berbeza-beza.</p>
+          </div>
+          <div class="factor-card">
+            <span class="factor-num">4</span>
+            <p class="prose">Perbezaan kepakaran dan bidang kekuatan dalam kalangan ulama.</p>
+          </div>
+          <div class="factor-card">
+            <span class="factor-num">5</span>
+            <p class="prose">Pergolakan politik yang berlaku dalam masyarakat Islam.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Comparison: Fuqaha al-Hadith vs Fuqaha al-Ra'y -->
+      <div class="chapter-band">
+        <div class="kicker-row">
+          <span class="kicker">Perbandingan Dua Aliran Ijtihad Utama</span>
+          <span class="badge-emerald" id="mazhab-status">Paparan Seimbang</span>
+        </div>
+        <h3 class="subhead" style="margin-bottom: var(--space-sm);">Fuqaha al-Hadith (Hijaz) lwn. Fuqaha al-Ra’y (Iraq)</h3>
+        <div class="btn-row" style="margin-bottom: var(--space-lg);" role="group" aria-label="Fokus aliran ijtihad">
+          <button type="button" class="btn is-active" id="btn-mazhab-both" onclick="focusMazhab('both')">Bandingkan Kedua-duanya</button>
+          <button type="button" class="btn" id="btn-mazhab-hadith" onclick="focusMazhab('hadith')">Fokus: Fuqaha al-Hadith</button>
+          <button type="button" class="btn" id="btn-mazhab-ray" onclick="focusMazhab('ray')">Fokus: Fuqaha al-Ra’y</button>
+        </div>
+
+        <div class="mazhab-wrapper">
+          <div class="mazhab-columns">
+            <article class="mazhab-card is-highlighted" id="card-mazhab-hadith">
+              <div class="kicker-row">
+                <span class="kicker">Hijaz · Madinah</span>
+                <span class="badge-emerald">Aliran Nas &amp; Sunnah</span>
+              </div>
+              <h4 class="subhead" style="margin-bottom: var(--space-sm);">Fuqaha al-Hadith</h4>
+              <p class="prose" style="margin-bottom: var(--space-md);">
+                Berpegang kuat kepada sunnah Nabi SAW dan tidak menggunakan akal serta ijtihad kecuali ketika keadaan yang sangat memerlukan.
+              </p>
+              <span class="arch-label" style="display: block; margin-bottom: var(--space-xs);">Tokoh Utama</span>
+              <ul class="clean-list">
+                <li>Said Ibn Musayib</li>
+                <li>Urwah Ibn Zubair</li>
+                <li>Abu Bakar Ibn Abd Al-Rahman</li>
+                <li><strong>Malik bin Anas</strong></li>
+              </ul>
+            </article>
+
+            <article class="mazhab-card is-highlighted" id="card-mazhab-ray">
+              <div class="kicker-row">
+                <span class="kicker">Kufah &amp; Basrah</span>
+                <span class="badge-terracotta">Aliran Ra’y &amp; Qias</span>
+              </div>
+              <h4 class="subhead" style="margin-bottom: var(--space-sm);">Fuqaha al-Ra’y</h4>
+              <p class="prose" style="margin-bottom: var(--space-md);">
+                Memahami al-Quran dengan menggunakan <em>ra’y</em> (pertimbangan akal berpandukan prinsip syarak), ijtihad, <em>qias</em> dan <em>istihsan</em>.
+              </p>
+              <span class="arch-label" style="display: block; margin-bottom: var(--space-xs);">Tokoh Utama</span>
+              <ul class="clean-list">
+                <li>Al-Qaman Ibn Qays</li>
+                <li>Masruq Ibn Ajd’ al-Hamdani</li>
+                <li>Aswad Ibn Yazid al-Nakhai</li>
+                <li><strong>Abu Hanifah</strong></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bahagian 4: Fiqh Muamalat Kehartaan -->
+    <section id="muamalat-harta" class="chapter-section reveal-section">
+      <div>
+        <span class="kicker">Bahagian 04 · Fiqh Muamalat Kehartaan</span>
+        <h2 class="section-title">Harta ialah amanah bernilai yang mewajibkan <em>ganti rugi</em> apabila dirosakkan</h2>
+      </div>
+
+      <div class="panel-highlight" style="margin-bottom: var(--space-xs);">
+        <span class="kicker">Menurut Al-Quran · Prinsip Pemilikan Mutlak</span>
+        <p class="prose" style="margin-top: var(--space-xs); font-size: 1.15rem;">
+          Harta merangkumi segala yang terdapat di muka bumi, dan <strong>pemilik harta yang mutlak dalam Islam ialah Allah SWT</strong>. Pemilikan manusia bersifat amanah dan tertakluk kepada tanggungjawab penjagaan serta jaminan.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <article class="panel">
+          <span class="kicker">Bahasa Arab</span>
+          <h3 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-sm);">Kepunyaan Individu atau Kumpulan</h3>
+          <p class="prose">
+            Sesuatu yang dimiliki oleh seseorang individu atau kumpulan manusia—sama ada perseorangan, syarikat atau pertubuhan—seperti barangan berharga, barang perniagaan, aset tetap, wang atau haiwan.
+          </p>
+        </article>
+
+        <article class="panel">
+          <span class="kicker">Dari Sudut Istilah</span>
+          <h3 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-sm);">Kuasa Penjagaan Harta</h3>
+          <p class="prose">
+            Memberikan kekuasaan kepada orang lain untuk menjaga sesuatu harta atau barang sama ada secara terang-terangan ataupun dengan isyarat.
+          </p>
+        </article>
+
+        <article class="panel">
+          <span class="kicker">Takrif Imam Syafi’e</span>
+          <h3 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-sm);">Nilai &amp; Tanggungan Ganti Rugi</h3>
+          <p class="prose">
+            Sesuatu yang berharga dan hendaklah diganti atau dibayar ganti rugi sekiranya berlaku kerosakan atau kemusnahan terhadapnya.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Bahagian 5: Undang-Undang Jenayah Islam -->
+    <section id="jenayah-islam" class="chapter-section reveal-section">
+      <div>
+        <span class="kicker">Bahagian 05 · Undang-Undang Jenayah Islam</span>
+        <h2 class="section-title">Keadilan jenayah menggabungkan pensabitan ketat, hukuman <em>hirabah</em> dan sepuluh tahap <em>ta’zir</em></h2>
+      </div>
+
+      <!-- Kalkulator Nisab 1/4 Dinar -->
+      <div class="chapter-band">
+        <div class="kicker-row">
+          <span class="kicker">Kalkulator Nilai Asas · Ukuran Nisab Emas</span>
+          <span class="badge-emerald">1 Dinar = 4.25 gm emas</span>
+        </div>
+        <h3 class="subhead" style="margin-bottom: var(--space-xs);">Penukar Nilai ¼ Dinar (atau 3 Dirham)</h3>
+        <p class="prose muted" style="margin-bottom: var(--space-md);">
+          Berdasarkan piawai sumber <strong>¼ Dinar @ 3 Dirham</strong> di mana <strong>1 Dinar = 4.25 gm emas</strong>, masukkan harga anggaran emas semasa (dalam RM/gram) untuk melihat nilai setara suku dinar.
+        </p>
+
+        <div class="control-row" style="margin-bottom: var(--space-md);">
+          <div class="field-group">
+            <label class="field-label" for="slider-gold">Laras Harga Emas Rujukan (RM / gram)</label>
+            <input type="range" id="slider-gold" class="range-input" min="250" max="600" step="5" value="400" oninput="syncGoldFromSlider(this.value)">
+          </div>
+          <div class="field-group" style="flex: 0 1 180px;">
+            <label class="field-label" for="input-gold">Harga Emas (RM / gm)</label>
+            <input type="number" id="input-gold" class="number-input" min="100" max="1500" step="1" value="400" oninput="syncGoldFromNumber(this.value)">
+          </div>
+          <div class="btn-row" role="group" aria-label="Nilai rujukan pantas">
+            <button type="button" class="btn" onclick="setGoldPreset(350)">RM 350/gm</button>
+            <button type="button" class="btn" onclick="setGoldPreset(400)">RM 400/gm</button>
+            <button type="button" class="btn" onclick="setGoldPreset(450)">RM 450/gm</button>
+          </div>
+        </div>
+
+        <div class="arch-grid">
+          <div class="arch-card is-featured">
+            <span class="arch-label">Nisab (¼ Dinar / 3 Dirham)</span>
+            <div class="arch-value" id="out-quarter-rm">RM 425.00</div>
+            <span class="arch-caption">Bersamaan 1.0625 gm emas</span>
+          </div>
+          <div class="arch-card">
+            <span class="arch-label">Nilai Penuh 1 Dinar</span>
+            <div class="arch-value" id="out-dinar-rm">RM 1,700.00</div>
+            <span class="arch-caption">Bersamaan 4.25 gm emas</span>
+          </div>
+          <div class="arch-card">
+            <span class="arch-label">Nilai Setara 1 Dirham</span>
+            <div class="arch-value" id="out-dirham-rm">RM 141.67</div>
+            <span class="arch-caption">Anggaran ⅓ daripada ¼ Dinar</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Merompak (Hirabah) -->
+      <div class="split-layout">
+        <div>
+          <span class="kicker">Kesalahan 5 · Merompak (Hirabah)</span>
+          <h3 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-sm);">Takrif &amp; Cara Pensabitan</h3>
+          <p class="prose">
+            Merompak ialah keluarnya secara seorangan atau berkumpulan dengan tujuan mengambil harta dengan kekerasan, ancaman atau ugutan—termasuk mengambil harta, membunuh atau mengugut dengan menggunakan senjata.
+          </p>
+          <div class="panel" style="margin-top: var(--space-md);">
+            <span class="kicker" style="margin-bottom: var(--space-xs);">Dua Cara Pensabitan</span>
+            <ul class="clean-list">
+              <li><strong>Keterangan 2 orang saksi</strong> yang memenuhi syarat.</li>
+              <li><strong>Pengakuan tertuduh</strong> sendiri.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tahap Kesalahan Merompak</th>
+                <th>Hukuman yang Ditetapkan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Menakut-nakutkan atau mengganggu ketenteraman awam</td>
+                <td><strong>Buang daerah</strong></td>
+              </tr>
+              <tr>
+                <td>Merompak sahaja</td>
+                <td><strong>Potong tangan secara bersilang</strong></td>
+              </tr>
+              <tr>
+                <td>Membunuh tanpa merompak</td>
+                <td><strong>Balas bunuh</strong></td>
+              </tr>
+              <tr>
+                <td>Membunuh dan merompak</td>
+                <td><strong>Balas bunuh dan disalib</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Memberontak & 10 Jenis Ta'zir -->
+      <div class="chapter-band">
+        <div class="kicker-row">
+          <span class="kicker">Kesalahan 6 (Memberontak) &amp; Hukuman Ta’zir</span>
+          <span class="badge-terracotta" id="tazir-stage-badge">Tahap 1 · Peringkat Awal</span>
+        </div>
+        <h3 class="subhead" style="margin-bottom: var(--space-xs);">Spektrum Sepuluh Jenis Hukuman Ta’zir</h3>
+        <p class="prose muted" style="margin-bottom: var(--space-md);">
+          Klik mana-mana peringkat daripada 1 hingga 10 untuk meneliti urutan hukuman ta’zir daripada pendekatan pemulihan lisan hingga hukuman berat.
+        </p>
+
+        <div class="tazir-strip" role="group" aria-label="Sepuluh peringkat hukuman ta’zir">
+          <button type="button" class="tazir-step is-selected" data-tazir="1" onclick="selectTazir(1)">
+            <span class="tazir-idx">01</span>
+            <span class="tazir-name">Nasihat</span>
+          </button>
+          <button type="button" class="tazir-step" data-tazir="2" onclick="selectTazir(2)">
+            <span class="tazir-idx">02</span>
+            <span class="tazir-name">Teguran</span>
+          </button>
+          <button type="button" class="tazir-step" data-tazir="3" onclick="selectTazir(3)">
+            <span class="tazir-idx">03</span>
+            <span class="tazir-name">Cemuhan</span>
+          </button>
+          <button type="button" class="tazir-step" data-tazir="4" onclick="selectTazir(4)">
+            <span class="tazir-idx">04</span>
+            <span class="tazir-name">Denda</span>
+          </button>
+          <button type="button" class="tazir-step" data-tazir="5" onclick="selectTazir(5)">
+            <span class="tazir-idx">05</span>
+            <span class="tazir-name">Ancaman</span>
+          </button>
+          <button type="button" class="tazir-step" data-tazir="6" onclick="selectTazir(6)">
+            <span class="tazir-idx">06</span>
+            <span class="tazir-name">Pemulauan</span>
+          </button>
+          <button type="button" class="tazir-step" data-tazir="7" onclick="selectTazir(7)">
+            <span class="tazir-idx">07</span>
+            <span class="tazir-name">Sebat</span>
+          </button>
+          <button type="button" class="tazir-step" data-tazir="8" onclick="selectTazir(8)">
+            <span class="tazir-idx">08</span>
+            <span class="tazir-name">Penjara</span>
+          </button>
+          <button type="button" class="tazir-step" data-tazir="9" onclick="selectTazir(9)">
+            <span class="tazir-idx">09</span>
+            <span class="tazir-name">Buang Daerah</span>
+          </button>
+          <button type="button" class="tazir-step" data-tazir="10" onclick="selectTazir(10)">
+            <span class="tazir-idx">10</span>
+            <span class="tazir-name">Bunuh</span>
+          </button>
+        </div>
+
+        <div class="panel" style="margin-top: var(--space-md);" id="tazir-detail" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Bahagian 6: Akhlak dan Tasawuf -->
+    <section id="akhlak-tasawuf" class="chapter-section reveal-section">
+      <div>
+        <span class="kicker">Bahagian 06 · Akhlak dan Tasawuf</span>
+        <h2 class="section-title">Tasawuf bukan sekadar kezuhudan lahiriah, tetapi pencapaian darjah <em>ihsan</em></h2>
+      </div>
+
+      <p class="prose">
+        Tasawuf sering diberikan gambaran yang hanya menyentuh sudut-sudut tertentu seperti ketinggian akhlak, kezuhudan, peribadatan atau kekeramatan lahiriah. Gambaran sebegini tidak menyentuh intipati sebenar tasawuf yang menyeluruh—iaitu <strong>pencapaian darjah <em>ihsan</em></strong> sebagaimana sabda Nabi Muhammad SAW:
+      </p>
+
+      <blockquote class="hadith-quote">
+        “Ihsan itu ialah engkau beribadah kepada Allah seolah-olah engkau melihatNya, sekiranya engkau tidak melihatNya, maka sesungguhnya Dia melihat engkau.”
+        <footer>Hadis Nabi Muhammad SAW · Intipati Darjah Ihsan</footer>
+      </blockquote>
+
+      <!-- Interactive Triad Architecture: Islam, Iman, Ihsan -->
+      <div class="split-layout">
+        <div class="triad-stage">
+          <span class="kicker">Kedudukan Tasawuf Dalam Islam · Klik Lapisan Binaan</span>
+          <svg viewBox="0 0 420 290" class="triad-svg" role="img" aria-label="Rajah interaktif tiga bahagian utama agama: Islam, Iman dan Ihsan">
+            <!-- Base: Islam -->
+            <g class="triad-layer" id="svg-islam" onclick="selectTriad('islam')" tabindex="0" role="button" aria-label="Pilih dimensi Islam">
+              <rect x="25" y="196" width="370" height="74" rx="10" fill="var(--surface-container)" stroke="var(--outline)" stroke-width="1.5"/>
+              <text x="210" y="226" text-anchor="middle" font-family="var(--font-headline)" font-size="24" font-weight="600" fill="var(--on-surface)">1. ISLAM (Lahiriah)</text>
+              <text x="210" y="250" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--on-surface-variant)">5 Rukun Utama: Syahadah · Solat · Puasa · Zakat · Haji</text>
+            </g>
+            <!-- Middle: Iman -->
+            <g class="triad-layer" id="svg-iman" onclick="selectTriad('iman')" tabindex="0" role="button" aria-label="Pilih dimensi Iman">
+              <rect x="55" y="108" width="310" height="74" rx="10" fill="var(--tertiary-container)" stroke="var(--tertiary)" stroke-width="1.5"/>
+              <text x="210" y="138" text-anchor="middle" font-family="var(--font-headline)" font-size="24" font-weight="600" fill="var(--on-tertiary-container)">2. IMAN (Keyakinan Hati)</text>
+              <text x="210" y="162" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--tertiary)">6 Rukun Iman · Teras Kepercayaan Dalaman</text>
+            </g>
+            <!-- Apex Arch: Ihsan / Tasawuf -->
+            <g class="triad-layer" id="svg-ihsan" onclick="selectTriad('ihsan')" tabindex="0" role="button" aria-label="Pilih dimensi Ihsan">
+              <path d="M90,94 L90,54 Q90,14 210,14 Q330,14 330,54 L330,94 Z" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="2"/>
+              <text x="210" y="54" text-anchor="middle" font-family="var(--font-headline)" font-size="24" font-weight="700" fill="var(--on-primary-container)">3. IHSAN (Tasawuf)</text>
+              <text x="210" y="76" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="600" fill="var(--primary)">Penyempurna, Pelengkap &amp; Penyeri Binaan</text>
+            </g>
+          </svg>
+
+          <div class="btn-row" role="group" aria-label="Pilih komponen agama">
+            <button type="button" class="btn" id="btn-triad-islam" onclick="selectTriad('islam')">Islam</button>
+            <button type="button" class="btn" id="btn-triad-iman" onclick="selectTriad('iman')">Iman</button>
+            <button type="button" class="btn is-active" id="btn-triad-ihsan" onclick="selectTriad('ihsan')">Ihsan (Tasawuf)</button>
+          </div>
+        </div>
+
+        <div class="panel" id="triad-detail" aria-live="polite"></div>
+      </div>
+
+      <!-- 9 Amalan Akhlak & Kebersihan Diri Checklist -->
+      <div class="chapter-band">
+        <div class="kicker-row">
+          <span class="kicker">Semakan Kendiri · 9 Amalan Akhlak &amp; Kebersihan Diri</span>
+          <span class="badge-emerald" id="amalan-count-badge">0 / 9 Diamalkan</span>
+        </div>
+        <h3 class="subhead" style="margin-bottom: var(--space-xs);">Penghayatan Harian daripada Kebersihan Diri hingga Keikhlasan</h3>
+        <p class="prose muted" style="margin-bottom: var(--space-md);">
+          Tandakan amalan yang sedang anda lazimi atau ingin perbaiki. Kemajuan anda disimpan secara automatik dalam sesi nota ini.
+        </p>
+
+        <div class="progress-track" aria-hidden="true" style="margin-bottom: var(--space-md);">
+          <div class="progress-fill" id="amalan-progress-bar"></div>
+        </div>
+
+        <div class="kicker-row" style="margin-bottom: var(--space-md);">
+          <div class="btn-row" role="group" aria-label="Tapis kategori amalan">
+            <button type="button" class="btn is-active" id="filter-amalan-all" onclick="filterAmalan('all')">Semua (9)</button>
+            <button type="button" class="btn" id="filter-amalan-fizikal" onclick="filterAmalan('fizikal')">Kebersihan Fizikal</button>
+            <button type="button" class="btn" id="filter-amalan-adab" onclick="filterAmalan('adab')">Adab Anggota</button>
+            <button type="button" class="btn" id="filter-amalan-rohani" onclick="filterAmalan('rohani')">Rohani &amp; Sifat</button>
+          </div>
+          <button type="button" class="btn" id="btn-reset-amalan" onclick="resetAmalan(this)">Set semula senarai</button>
+        </div>
+
+        <div id="amalan-empty-state" class="panel" style="display: none; margin-bottom: var(--space-md);">
+          <p class="prose">Tiada amalan yang ditandakan lagi. Klik mana-mana kotak amalan di bawah untuk memulakan semakan kendiri anda.</p>
+        </div>
+
+        <div id="amalan-grid" class="amalan-list"></div>
+      </div>
+    </section>
+
+    <!-- Sumber -->
+    <footer class="chapter-section" style="padding-bottom: var(--space-2xl);">
+      <div class="ornament-rule" aria-hidden="true">◆ Nota Sumber ◆</div>
+      <p class="prose muted" style="max-width: 75ch; font-size: 0.9375rem;">
+        Kandungan interaktif ini disusun daripada enam bahan kuliah Pengajian Islam:
+        <em>Topik 1: Islam sebagai al-Deen</em> (al-Hadith, al-Sunnah, Qiyas &amp; ’illah),
+        <em>Topik 2: Ulum al-Quran dan Ulum al-Hadith</em> (takrif maqbul/mardud &amp; sejarah penulisan zaman Nabi SAW),
+        <em>Topik 4: Perkembangan Mazhab Fiqh</em> (pengertian mazhab, lima faktor kelahiran, Fuqaha al-Hadith dan Fuqaha al-Ra’y),
+        <em>Topik 6: Fiqh Muamalat Kehartaan</em> (takrif bahasa Arab, istilah, Imam Syafi’e &amp; al-Quran),
+        <em>Topik 7: Undang-Undang Jenayah Islam</em> (nisab ¼ Dinar/3 Dirham, hirabah &amp; 10 jenis ta’zir), dan
+        <em>Topik 8: Akhlak dan Tasawuf</em> (binaan Islam–Iman–Ihsan &amp; 9 amalan harian).
+      </p>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    const qiyasData = {
+      jaliy: {
+        badge: `Qiyas Jaliy (’Illah Jelas)`,
+        nodes: [
+          {
+            label: `Hukum Asal (Nas)`,
+            title: `Larangan Hakim Marah`,
+            text: `Nabi Muhammad SAW melarang seorang qadhi membuat keputusan penghakiman ketika berada dalam keadaan marah.`
+          },
+          {
+            label: `Penghubung (’Illah Jelas)`,
+            title: `Gangguan Fikiran & Hati`,
+            text: `Keadaan emosi atau fizikal yang mengganggu ketenteraman hati dan kejernihan pertimbangan qadhi semasa menjatuhkan hukum.`,
+            isIllah: true
+          },
+          {
+            label: `Hukum Cabang (Qiyas)`,
+            title: `Dilarang Menahan Kencing`,
+            text: `Qadhi dilarang membuat keputusan semasa menahan kencing kerana turut mengandungi gangguan fikiran yang sama jelas.`
+          }
+        ]
+      },
+      khafiy: {
+        badge: `Qiyas Khafiy (’Illah Tersembunyi)`,
+        nodes: [
+          {
+            label: `Hukum Asal (Nas)`,
+            title: `Riba Timbangan Gandum`,
+            text: `Pengharaman tambahan timbangan dalam pertukaran gandum sebagaimana yang ditetapkan dalam syarak.`
+          },
+          {
+            label: `Penghubung (’Illah Tersembunyi)`,
+            title: `Persamaan Sifat Ditimbang`,
+            text: `Kedua-duanya merupakan barangan yang ditimbang—walaupun gandum ialah makanan sedangkan tumbuhan tersebut tidak boleh dimakan.`,
+            isIllah: true
+          },
+          {
+            label: `Hukum Cabang (Qiyas)`,
+            title: `Riba Timbangan Tumbuhan`,
+            text: `Diharamkan riba tambahan pada timbangan tumbuhan hasil qiyas terhadap pengharaman tambahan timbangan gandum.`
+          }
+        ]
+      },
+      jenis: {
+        badge: `3 Jenis Kedudukan ’Illah`,
+        nodes: [
+          {
+            label: `Jenis Pertama`,
+            title: `Qiyas Aula`,
+            text: `Kedudukan ’illah pada hukum cabang adalah lebih utama dan lebih kuat berbanding hukum asal.`
+          },
+          {
+            label: `Jenis Kedua`,
+            title: `Qiyas Musawi`,
+            text: `Kedudukan ’illah pada hukum cabang adalah sama dan setara dengan ’illah pada hukum asal.`,
+            isIllah: true
+          },
+          {
+            label: `Jenis Ketiga`,
+            title: `Qiyas Adna`,
+            text: `Kedudukan ’illah pada hukum cabang adalah lebih rendah kekuatannya berbanding ’illah pada hukum asal.`
+          }
+        ]
+      }
+    };
+
+    const tazirData = {
+      1: {
+        kategori: `Pemulihan Lisan & Bimbingan`,
+        tajuk: `01 · Nasihat`,
+        huraian: `Peringkat paling ringan yang mendidik pesalah secara berhemah agar menyedari kesilapan dan kembali kepada landasan yang benar.`
+      },
+      2: {
+        kategori: `Pemulihan Lisan & Bimbingan`,
+        tajuk: `02 · Teguran`,
+        huraian: `Teguran rasmi oleh pihak berkuasa atau hakim bagi mengingatkan pesalah supaya tidak mengulangi perbuatan salah tersebut.`
+      },
+      3: {
+        kategori: `Tekanan Moral & Sosial`,
+        tajuk: `03 · Cemuhan`,
+        huraian: `Celaan terbuka atau pernyataan tidak reda terhadap kesalahan bagi menimbulkan rasa keinsafan dan pencegahan.`
+      },
+      4: {
+        kategori: `Tindakan Harta`,
+        tajuk: `04 · Denda`,
+        huraian: `Hukuman berbentuk bayaran kewangan yang ditetapkan mengikut budi bicara kehakiman bersesuaian dengan kesalahan.`
+      },
+      5: {
+        kategori: `Tekanan Moral & Pencegahan`,
+        tajuk: `05 · Ancaman`,
+        huraian: `Amaran tegas akan dikenakan hukuman yang lebih berat sekiranya kesalahan diteruskan atau diulangi.`
+      },
+      6: {
+        kategori: `Sekatan Sosial`,
+        tajuk: `06 · Pemulauan`,
+        huraian: `Pemutusan atau pembatasan interaksi sosial buat tempoh tertentu sebagai pengajaran kepada pesalah.`
+      },
+      7: {
+        kategori: `Hukuman Fizikal`,
+        tajuk: `07 · Sebat`,
+        huraian: `Hukuman sebat ta’zir yang kadarnya ditentukan oleh hakim untuk mencegah jenayah yang lebih serius.`
+      },
+      8: {
+        kategori: `Sekatan Kebebasan`,
+        tajuk: `08 · Penjara`,
+        huraian: `Penahanan bagi tempoh tertentu sehingga pesalah insaf atau tamat tempoh yang diputuskan mahkamah.`
+      },
+      9: {
+        kategori: `Sekatan Wilayah`,
+        tajuk: `09 · Buang Daerah`,
+        huraian: `Pengasingan pesalah daripada kawasan kediaman asalnya untuk menyekat pengaruh atau mudarat terhadap masyarakat setempat.`
+      },
+      10: {
+        kategori: `Hukuman Maksimum`,
+        tajuk: `10 · Bunuh`,
+        huraian: `Peringkat hukuman tertinggi dalam ta’zir yang hanya dikenakan bagi kesalahan luar biasa yang mengancam keselamatan awam dan negara.`
+      }
+    };
+
+    const triadData = {
+      islam: {
+        kicker: `Bahagian 1 · Amalan Lahiriah`,
+        tajuk: `Islam — Pelaksanaan Lima Rukun Utama`,
+        huraian: `Islam merujuk kepada amalan lahiriah iaitu pelaksanaan terhadap perintah-perintah agama yang berpaksi pada lima rukun utamanya:`,
+        senarai: [
+          `Mengucap dua kalimah syahadah`,
+          `Mendirikan solat`,
+          `Berpuasa di bulan Ramadan`,
+          `Menunaikan zakat`,
+          `Mengerjakan haji bagi yang berkemampuan`
+        ]
+      },
+      iman: {
+        kicker: `Bahagian 2 · Keyakinan Hati`,
+        tajuk: `Iman — Teras Enam Rukun Kepercayaan`,
+        huraian: `Iman merujuk kepada keyakinan hati terhadap rukun-rukun iman yang berpaksi pada enam rukun utamanya:`,
+        senarai: [
+          `Kepercayaan kepada Allah SWT`,
+          `Kepercayaan kepada para malaikat`,
+          `Kepercayaan kepada kitab-kitab`,
+          `Kepercayaan kepada rasul-rasul`,
+          `Kepercayaan kepada hari akhirat`,
+          `Kepercayaan kepada qada’ serta qadar`
+        ]
+      },
+      ihsan: {
+        kicker: `Bahagian 3 · Kedudukan Tasawuf`,
+        tajuk: `Ihsan — Penyempurna, Pelengkap & Penyeri Binaan`,
+        huraian: `Ihsan merujuk kepada amalan batin manusia iaitu penyaksian hati terhadap hadrat Ilahi. Ia merupakan pelengkap dan penyeri kepada binaan Islam serta Iman:`,
+        senarai: [
+          `Beribadah kepada Allah SWT seolah-olah melihat-Nya`,
+          `Menyedari bahawa Allah SWT sentiasa melihat hamba-Nya`,
+          `Menyatukan kesedaran batin dengan pelaksanaan rukun lahiriah`
+        ]
+      }
+    };
+
+    const amalanItems = [
+      {
+        id: 1,
+        kategori: `fizikal`,
+        label: `Kebersihan Fizikal`,
+        teks: `Menjaga kebersihan secara menyeluruh dengan cara mandi dan menyucikan diri.`
+      },
+      {
+        id: 2,
+        kategori: `fizikal`,
+        label: `Kebersihan Fizikal`,
+        teks: `Memotong kuku tangan dan kaki sekali setiap minggu.`
+      },
+      {
+        id: 3,
+        kategori: `fizikal`,
+        label: `Kebersihan Fizikal`,
+        teks: `Memotong rambut setiap kali ia panjang, menjaga kebersihannya dan menyikatnya selalu.`
+      },
+      {
+        id: 4,
+        kategori: `adab`,
+        label: `Adab Anggota`,
+        teks: `Mengutamakan bahagian kanan dalam semua perkara yang mulia seperti ketika mandi, berwudhuk, makan dan minum.`
+      },
+      {
+        id: 5,
+        kategori: `adab`,
+        label: `Adab Anggota`,
+        teks: `Mengutamakan kiri bagi perkara yang tidak mulia seperti menanggalkan pakaian dan kasut, beristinjak, meludah dan lain-lain.`
+      },
+      {
+        id: 6,
+        kategori: `adab`,
+        label: `Adab Anggota`,
+        teks: `Mengalihkan wajah ketika bersin dari muka manusia, makanan dan minuman serta memuji Allah SWT selepas bersin.`
+      },
+      {
+        id: 7,
+        kategori: `rohani`,
+        label: `Rohani & Sifat`,
+        teks: `Membiasakan diri dengan amal soleh seperti beribadah, bersedekah, sembahyang sunat, berzikir dan membaca al-Quran.`
+      },
+      {
+        id: 8,
+        kategori: `rohani`,
+        label: `Rohani & Sifat`,
+        teks: `Memberi nasihat dan sedia menerimanya, serta membiasakan hidup sederhana, mensyukuri yang sedikit dan meninggalkan hidup bermewah-mewah bagi menjauhkan diri daripada takbur.`
+      },
+      {
+        id: 9,
+        kategori: `rohani`,
+        label: `Rohani & Sifat`,
+        teks: `Ikhlas kerana Allah SWT dalam semua pekerjaan.`
+      }
+    ];
+
+    let appState = {
+      qiyas: `jaliy`,
+      mazhab: `both`,
+      goldPrice: 400,
+      tazir: 1,
+      triad: `ihsan`,
+      amalanFilter: `all`,
+      checkedAmalan: []
+    };
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (err) {
+          /* Ignore storage errors cleanly */
+        }
+      }
+    }
+
+    function selectQiyas(key) {
+      if (!qiyasData[key]) return;
+      appState.qiyas = key;
+
+      const badge = document.getElementById(`qiyas-badge`);
+      const stage = document.getElementById(`qiyas-stage`);
+      const btnJaliy = document.getElementById(`btn-qiyas-jaliy`);
+      const btnKhafiy = document.getElementById(`btn-qiyas-khafiy`);
+      const btnJenis = document.getElementById(`btn-qiyas-jenis`);
+
+      if (btnJaliy) btnJaliy.classList.toggle(`is-active`, key === `jaliy`);
+      if (btnKhafiy) btnKhafiy.classList.toggle(`is-active`, key === `khafiy`);
+      if (btnJenis) btnJenis.classList.toggle(`is-active`, key === `jenis`);
+
+      const data = qiyasData[key];
+      if (badge) badge.textContent = data.badge;
+
+      if (stage) {
+        stage.innerHTML = data.nodes.map(function(node) {
+          const cls = node.isIllah ? `qiyas-node is-illah` : `qiyas-node`;
+          return `
+            <div class="${cls}">
+              <span class="kicker">${node.label}</span>
+              <h4 class="subhead">${node.title}</h4>
+              <p class="prose">${node.text}</p>
+            </div>
+          `;
+        }).join(``);
+      }
+      persistState();
+    }
+
+    function focusMazhab(mode) {
+      appState.mazhab = mode;
+      const btnBoth = document.getElementById(`btn-mazhab-both`);
+      const btnHadith = document.getElementById(`btn-mazhab-hadith`);
+      const btnRay = document.getElementById(`btn-mazhab-ray`);
+      const cardHadith = document.getElementById(`card-mazhab-hadith`);
+      const cardRay = document.getElementById(`card-mazhab-ray`);
+      const status = document.getElementById(`mazhab-status`);
+
+      if (btnBoth) btnBoth.classList.toggle(`is-active`, mode === `both`);
+      if (btnHadith) btnHadith.classList.toggle(`is-active`, mode === `hadith`);
+      if (btnRay) btnRay.classList.toggle(`is-active`, mode === `ray`);
+
+      if (cardHadith) {
+        cardHadith.classList.toggle(`is-dimmed`, mode === `ray`);
+        cardHadith.classList.toggle(`is-highlighted`, mode === `both` || mode === `hadith`);
+      }
+      if (cardRay) {
+        cardRay.classList.toggle(`is-dimmed`, mode === `hadith`);
+        cardRay.classList.toggle(`is-highlighted`, mode === `both` || mode === `ray`);
+      }
+      if (status) {
+        if (mode === `both`) status.textContent = `Paparan Seimbang`;
+        else if (mode === `hadith`) status.textContent = `Fokus: Fuqaha al-Hadith`;
+        else status.textContent = `Fokus: Fuqaha al-Ra’y`;
+      }
+      persistState();
+    }
+
+    function updateGoldDisplay(rawVal) {
+      const parsed = parseFloat(rawVal);
+      const price = isNaN(parsed) || parsed < 0 ? 0 : parsed;
+      appState.goldPrice = price;
+
+      const oneDinar = price * 4.25;
+      const quarterDinar = oneDinar * 0.25;
+      const oneDirham = quarterDinar / 3;
+
+      const elQuarter = document.getElementById(`out-quarter-rm`);
+      const elDinar = document.getElementById(`out-dinar-rm`);
+      const elDirham = document.getElementById(`out-dirham-rm`);
+
+      if (elQuarter) elQuarter.textContent = `RM ` + quarterDinar.toLocaleString(`ms-MY`, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      if (elDinar) elDinar.textContent = `RM ` + oneDinar.toLocaleString(`ms-MY`, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      if (elDirham) elDirham.textContent = `RM ` + oneDirham.toLocaleString(`ms-MY`, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function syncGoldFromSlider(val) {
+      const numEl = document.getElementById(`input-gold`);
+      if (numEl) numEl.value = val;
+      updateGoldDisplay(val);
+      persistState();
+    }
+
+    function syncGoldFromNumber(val) {
+      const sliderEl = document.getElementById(`slider-gold`);
+      if (sliderEl) {
+        const clamped = Math.min(600, Math.max(250, parseFloat(val) || 250));
+        sliderEl.value = clamped;
+      }
+      updateGoldDisplay(val);
+      persistState();
+    }
+
+    function setGoldPreset(val) {
+      const sliderEl = document.getElementById(`slider-gold`);
+      const numEl = document.getElementById(`input-gold`);
+      if (sliderEl) sliderEl.value = val;
+      if (numEl) numEl.value = val;
+      updateGoldDisplay(val);
+      persistState();
+    }
+
+    function selectTazir(step) {
+      if (!tazirData[step]) return;
+      appState.tazir = step;
+
+      const buttons = document.querySelectorAll(`.tazir-step`);
+      buttons.forEach(function(btn) {
+        const btnStep = parseInt(btn.getAttribute(`data-tazir`), 10);
+        btn.classList.toggle(`is-selected`, btnStep === step);
+      });
+
+      const info = tazirData[step];
+      const badge = document.getElementById(`tazir-stage-badge`);
+      const detail = document.getElementById(`tazir-detail`);
+
+      if (badge) badge.textContent = `Tahap ` + step + ` · ` + info.kategori;
+      if (detail) {
+        detail.innerHTML = `
+          <span class="kicker">${info.kategori}</span>
+          <h4 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-xs);">${info.tajuk}</h4>
+          <p class="prose">${info.huraian}</p>
+        `;
+      }
+      persistState();
+    }
+
+    function selectTriad(key) {
+      if (!triadData[key]) return;
+      appState.triad = key;
+
+      const btnIslam = document.getElementById(`btn-triad-islam`);
+      const btnIman = document.getElementById(`btn-triad-iman`);
+      const btnIhsan = document.getElementById(`btn-triad-ihsan`);
+
+      if (btnIslam) btnIslam.classList.toggle(`is-active`, key === `islam`);
+      if (btnIman) btnIman.classList.toggle(`is-active`, key === `iman`);
+      if (btnIhsan) btnIhsan.classList.toggle(`is-active`, key === `ihsan`);
+
+      const svgIslam = document.getElementById(`svg-islam`);
+      const svgIman = document.getElementById(`svg-iman`);
+      const svgIhsan = document.getElementById(`svg-ihsan`);
+
+      if (svgIslam) svgIslam.style.opacity = key === `islam` ? `1` : `0.62`;
+      if (svgIman) svgIman.style.opacity = key === `iman` ? `1` : `0.62`;
+      if (svgIhsan) svgIhsan.style.opacity = key === `ihsan` ? `1` : `0.62`;
+
+      const info = triadData[key];
+      const detail = document.getElementById(`triad-detail`);
+      if (detail) {
+        const listHtml = info.senarai.map(function(item) {
+          return `<li>` + item + `</li>`;
+        }).join(``);
+        detail.innerHTML = `
+          <span class="kicker">${info.kicker}</span>
+          <h3 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-sm);">${info.tajuk}</h3>
+          <p class="prose" style="margin-bottom: var(--space-md);">${info.huraian}</p>
+          <ul class="clean-list">${listHtml}</ul>
+        `;
+      }
+      persistState();
+    }
+
+    function toggleAmalan(id) {
+      const idx = appState.checkedAmalan.indexOf(id);
+      if (idx === -1) {
+        appState.checkedAmalan.push(id);
+      } else {
+        appState.checkedAmalan.splice(idx, 1);
+      }
+      const resetBtn = document.getElementById(`btn-reset-amalan`);
+      if (resetBtn) {
+        resetBtn.dataset.armed = `false`;
+        resetBtn.classList.remove(`btn-warn-armed`);
+        resetBtn.textContent = `Set semula senarai`;
+      }
+      renderAmalan();
+      persistState();
+    }
+
+    function filterAmalan(cat) {
+      appState.amalanFilter = cat;
+      const btnAll = document.getElementById(`filter-amalan-all`);
+      const btnFizikal = document.getElementById(`filter-amalan-fizikal`);
+      const btnAdab = document.getElementById(`filter-amalan-adab`);
+      const btnRohani = document.getElementById(`filter-amalan-rohani`);
+
+      if (btnAll) btnAll.classList.toggle(`is-active`, cat === `all`);
+      if (btnFizikal) btnFizikal.classList.toggle(`is-active`, cat === `fizikal`);
+      if (btnAdab) btnAdab.classList.toggle(`is-active`, cat === `adab`);
+      if (btnRohani) btnRohani.classList.toggle(`is-active`, cat === `rohani`);
+
+      renderAmalan();
+      persistState();
+    }
+
+    function resetAmalan(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.classList.add(`btn-warn-armed`);
+        btn.textContent = `Klik sekali lagi untuk set semula`;
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.classList.remove(`btn-warn-armed`);
+      btn.textContent = `Set semula senarai`;
+      appState.checkedAmalan = [];
+      renderAmalan();
+      persistState();
+    }
+
+    function renderAmalan() {
+      const grid = document.getElementById(`amalan-grid`);
+      const badge = document.getElementById(`amalan-count-badge`);
+      const bar = document.getElementById(`amalan-progress-bar`);
+      const empty = document.getElementById(`amalan-empty-state`);
+
+      const totalChecked = appState.checkedAmalan.length;
+      if (badge) badge.textContent = totalChecked + ` / 9 Diamalkan`;
+      if (bar) bar.style.width = Math.round((totalChecked / 9) * 100) + `%`;
+      if (empty) empty.style.display = totalChecked === 0 ? `block` : `none`;
+
+      if (!grid) return;
+      const filtered = amalanItems.filter(function(item) {
+        return appState.amalanFilter === `all` || item.kategori === appState.amalanFilter;
+      });
+
+      grid.innerHTML = filtered.map(function(item) {
+        const isChecked = appState.checkedAmalan.indexOf(item.id) !== -1;
+        const checkedAttr = isChecked ? `checked` : ``;
+        const cls = isChecked ? `amalan-item is-checked` : `amalan-item`;
+        return `
+          <label class="${cls}">
+            <input type="checkbox" class="amalan-checkbox" ${checkedAttr} onchange="toggleAmalan(${item.id})">
+            <div>
+              <span class="kicker" style="display: block; margin-bottom: var(--space-xs);">${item.id}. ${item.label}</span>
+              <span>${item.teks}</span>
+            </div>
+          </label>
+        `;
+      }).join(``);
+    }
+
+    function setupScrollReveal() {
+      if (!(`IntersectionObserver` in window)) return;
+      const sections = document.querySelectorAll(`.reveal-section`);
+      sections.forEach(function(sec) {
+        sec.classList.add(`is-pending`);
+      });
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove(`is-pending`);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      sections.forEach(function(sec) {
+        observer.observe(sec);
+      });
+    }
+
+    function bindSvgKeyboard() {
+      [`islam`, `iman`, `ihsan`].forEach(function(key) {
+        const el = document.getElementById(`svg-` + key);
+        if (el) {
+          el.addEventListener(`keydown`, function(e) {
+            if (e.key === `Enter` || e.key === ` `) {
+              e.preventDefault();
+              selectTriad(key);
+            }
+          });
+        }
+      });
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (saved.qiyas && qiyasData[saved.qiyas]) appState.qiyas = saved.qiyas;
+            if (saved.mazhab) appState.mazhab = saved.mazhab;
+            if (typeof saved.goldPrice === `number`) appState.goldPrice = saved.goldPrice;
+            if (saved.tazir && tazirData[saved.tazir]) appState.tazir = saved.tazir;
+            if (saved.triad && triadData[saved.triad]) appState.triad = saved.triad;
+            if (saved.amalanFilter) appState.amalanFilter = saved.amalanFilter;
+            if (Array.isArray(saved.checkedAmalan)) appState.checkedAmalan = saved.checkedAmalan;
+          }
+        } catch (err) {
+          /* Fallback to defaults cleanly */
+        }
+      }
+
+      selectQiyas(appState.qiyas);
+      focusMazhab(appState.mazhab);
+      setGoldPreset(appState.goldPrice);
+      selectTazir(appState.tazir);
+      selectTriad(appState.triad);
+      filterAmalan(appState.amalanFilter);
+      bindSvgKeyboard();
+      setupScrollReveal();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
